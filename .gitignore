@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/Inxi.NET.wiki/v16
+/.vs/VSWorkspaceState.json
+/.vs/slnx.sqlite
+/.vs/
