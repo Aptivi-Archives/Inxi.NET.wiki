@@ -1,0 +1,19 @@
+## Hard drive module
+
+This lists information about the hard drives that are parsed by Inxi. You can use the below properties to learn more about its information.
+
+You can call the module either by enumerating through the entire dictionary of the hard drives, or you can use their names directly as follows:
+```vb
+HardwareInfo.HDD("TOSHIBA DT01ACA100").<property>
+```
+which `<property>` is:
+
+| Property       | Type                             | Description
+|:---------------|:---------------------------------|:------------
+| .ID            | String                           | Drive ID
+| .Size          | String                           | Drive size<sup>1</sup>
+| .Model         | String                           | Drive model
+| .Vendor        | String                           | Drive vendor
+| .Partitions    | Dictionary(Of String, Partition) | [[Drive partitions]]
+
+<sup>1</sup>Drive size is automatically GiB in Inxi on Unix systems, and is in bytes on Windows systems.

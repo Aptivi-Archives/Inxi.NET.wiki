@@ -1,0 +1,15 @@
+## Sound module
+
+This lists information about the sound cards that are parsed by Inxi. You can use the below properties to learn more about its information.
+
+You can call the module either by enumerating through the entire dictionary of the sound cards, or you can use their names directly as follows:
+```vb
+HardwareInfo.Sound("Creative X-Fi Audio Processor (WDM)").<property>
+```
+which `<property>` is:
+
+| Property | Type    | Description
+|:---------|:--------|:------------
+| .Name    | String  | Sound card name
+| .Vendor  | String  | Sound card vendor
+| .Driver  | String  | Sound card driver
