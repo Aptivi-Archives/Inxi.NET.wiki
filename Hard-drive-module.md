@@ -14,6 +14,10 @@ which `<property>` is:
 | .Size          | String                           | Drive size<sup>1</sup>
 | .Model         | String                           | Drive model
 | .Vendor        | String                           | Drive vendor
+| .Speed         | String                           | Drive speed<sup>2</sup>
+| .Serial        | String                           | Drive serial number
 | .Partitions    | Dictionary(Of String, Partition) | [[Drive partitions]]
 
 <sup>1</sup>Drive size is automatically GiB in Inxi on Unix systems, and is in bytes on Windows systems.
+
+<sup>2</sup>Not implemented in Windows.

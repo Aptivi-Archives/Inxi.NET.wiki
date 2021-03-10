@@ -15,4 +15,5 @@ which `<property>` is:
 | .FreeMemory    | String | Free memory<sup>1</sup><sup>2</sup>
 
 <sup>1</sup>Memory is automatically GiB in Inxi on Unix systems, and is in bytes on Windows systems.
+
 <sup>2</sup>Not implemented in Inxi

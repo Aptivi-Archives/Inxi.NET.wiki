@@ -23,4 +23,5 @@ which `<property>` is:
 | .Speed         | String  | CPU speed
 
 <sup>1</sup>Not implemented in Windows.
+
 <sup>2</sup>Not implemented in Linux.
