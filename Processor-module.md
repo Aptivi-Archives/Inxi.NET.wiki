@@ -17,6 +17,10 @@ which `<property>` is:
 | .Milestone     | String  | CPU milestone<sup>1</sup>
 | .Flags         | String  | CPU flags
 | .L2            | String  | L2 cache size
+| .L3            | Integer | L3 cache size<sup>2</sup>
+| .Rev           | String  | CPU rev<sup>1</sup>
+| .BogoMips      | Integer | CPU bogomips<sup>1</sup>
 | .Speed         | String  | CPU speed
 
 <sup>1</sup>Not implemented in Windows.
+<sup>2</sup>Not implemented in Linux.
