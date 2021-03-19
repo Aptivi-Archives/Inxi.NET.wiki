@@ -2,6 +2,16 @@
 
 This lists information about the sound cards that are parsed by Inxi. You can use the below properties to learn more about its information.
 
+NOTE: Not implemented in macOS.
+
+Module name according to each operating system:
+
+| OS      | Module name
+|:--------|-------------
+| Linux   | 005#Audio
+| Windows | Win32_SoundDevice
+| macOS   | SPAudioDataType
+
 You can call the module either by enumerating through the entire dictionary of the sound cards, or you can use their names directly as follows:
 ```vb
 HardwareInfo.Sound("Creative X-Fi Audio Processor (WDM)").<property>

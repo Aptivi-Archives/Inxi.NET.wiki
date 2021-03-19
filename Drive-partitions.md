@@ -1,6 +1,9 @@
+
 ## Drive partitions
 
 This lists information about the partitions of a hard drive that are parsed by Inxi. You can use the below properties to learn more about its information.
+
+NOTE: Not implemented in macOS.
 
 You can call the module either by enumerating through the entire dictionary of the partitions, or you can use their names directly as follows:
 ```vb

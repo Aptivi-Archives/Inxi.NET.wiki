@@ -2,6 +2,16 @@
 
 This lists information about the graphics cards that are parsed by Inxi. You can use the below properties to learn more about its information.
 
+NOTE: Not implemented in macOS.
+
+Module name according to each operating system:
+
+| OS      | Module name
+|:--------|-------------
+| Linux   | 004#Graphics
+| Windows | Win32_VideoController
+| macOS   | SPDisplaysDataType
+
 You can call the module either by enumerating through the entire dictionary of the graphics cards, or you can use the graphics card name directly as follows:
 ```vb
 HardwareInfo.GPU("NVIDIA GeForce RTX 3080 SUPER").<property>
