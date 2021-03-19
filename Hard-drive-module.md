@@ -21,7 +21,7 @@ which `<property>` is:
 | .ID            | String                           | Drive ID
 | .Size          | String                           | Drive size<sup>1</sup>
 | .Model         | String                           | Drive model
-| .Vendor        | String                           | Drive vendor
+| .Vendor        | String                           | Drive vendor<sup>3</sup>
 | .Speed         | String                           | Drive speed<sup>2</sup> <sup>3</sup>
 | .Serial        | String                           | Drive serial number
 | .Partitions    | Dictionary(Of String, Partition) | [[Drive partitions]]<sup>3</sup>

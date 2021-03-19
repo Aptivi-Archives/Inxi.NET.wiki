@@ -18,8 +18,8 @@ which `<property>` is:
 
 | Property        | Type    | Description
 |:----------------|:--------|:------------
-| .Hostname       | String  | Host name<sup>2</sup>
-| .SystemVersion  | String  | Linux kernel version or Windows NT kernel version
+| .Hostname       | String  | Host name
+| .SystemVersion  | String  | Unix/BSD kernel version or Windows NT kernel version
 | .SystemBits     | Integer | System bits<sup>2</sup>
 | .SystemDistro   | String  | System name
 | .DesktopManager | String  | Desktop manager<sup>1</sup> <sup>2</sup>

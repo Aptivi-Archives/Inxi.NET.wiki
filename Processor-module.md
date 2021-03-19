@@ -19,15 +19,15 @@ which `<property>` is:
 | Property       | Type    | Description
 |:---------------|:--------|:------------
 | .Name          | String  | CPU name<sup>3</sup>
-| .Topology      | String  | CPU topology<sup>1</sup>
-| .Type          | String  | CPU type
-| .Bits          | Integer | CPU bits (32-bit or 64-bit)
-| .Milestone     | String  | CPU milestone<sup>1</sup>
-| .Flags         | String  | CPU flags
+| .Topology      | String  | CPU topology<sup>1</sup> <sup>3</sup>
+| .Type          | String  | CPU type<sup>3</sup>
+| .Bits          | Integer | CPU bits (32-bit or 64-bit)<sup>3</sup>
+| .Milestone     | String  | CPU milestone<sup>1</sup> <sup>3</sup>
+| .Flags         | String  | CPU flags<sup>3</sup>
 | .L2            | String  | L2 cache size
 | .L3            | Integer | L3 cache size<sup>2</sup>
-| .Rev           | String  | CPU rev<sup>1</sup>
-| .BogoMips      | Integer | CPU bogomips<sup>1</sup>
+| .Rev           | String  | CPU rev<sup>1</sup> <sup>3</sup>
+| .BogoMips      | Integer | CPU bogomips<sup>1</sup> <sup>3</sup>
 | .Speed         | String  | CPU speed
 
 <sup>1</sup>Not implemented in Windows.
