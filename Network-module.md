@@ -20,7 +20,7 @@ which `<property>` is:
 |:---------------|:-------|:------------
 | .Name          | String | Network card name<sup>2</sup>
 | .Driver        | String | Driver used<sup>2</sup>
-| .DriverVersion | String | Driver version used<sup>1</sup> <sup>2</sup>
+| .DriverVersion | String | Driver version used<sup>2</sup>
 | .Duplex        | String | Network duplex<sup>1</sup>
 | .Speed         | String | Network speed
 | .State         | String | Network state<sup>2</sup>
