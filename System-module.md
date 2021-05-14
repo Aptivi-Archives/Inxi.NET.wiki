@@ -23,7 +23,7 @@ which `<property>` is:
 | .SystemBits     | Integer | System bits<sup>2</sup>
 | .SystemDistro   | String  | System name
 | .DesktopManager | String  | Desktop manager<sup>1</sup> <sup>2</sup>
-| .WindowManager  | String  | Window manager<sup>1</sup> <sup>2</sup>
+| .WindowManager  | String  | Window manager<sup>2</sup>
 | .DisplayManager | String  | Display manager<sup>1</sup> <sup>2</sup>
 
 <sup>1</sup>Not implemented in Windows
