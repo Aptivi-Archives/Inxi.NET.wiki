@@ -6,6 +6,10 @@ Such operation can be established by making a new object reference to the `Inxi`
 ```vb
 Dim InxiInstance As New Inxi()
 ```
+You can also selectively parse hardware by using this overload:
+```vb
+Dim InxiInstance As New Inxi(InxiParseFlags)
+```
 You can then use this instance to get information about hardware. You can either call `InxiInstance.Hardware` directly, or make an object reference to it, making you write less.
 ```vb
 Dim HardwareInfo As HardwareInfo = InxiInstance.Hardware
