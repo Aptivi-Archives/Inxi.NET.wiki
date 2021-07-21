@@ -19,5 +19,10 @@ which `<property>` is:
 | Property          | Type    | Description
 |:------------------|:--------|:------------
 | .Type             | String  | Machine type (Desktop or Laptop)
+| .Product          | String  | Machine product name
+| .System           | String  | Machine system name
+| .Chassis          | String  | Machine chassis<sup>1</sup>
 | .MoboManufacturer | String  | Motherboard manufacturer
 | .MoboModel        | String  | Motherboard model
+
+<sup>1</sup>Not implemented in Windows

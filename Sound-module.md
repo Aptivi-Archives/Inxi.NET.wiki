@@ -23,3 +23,9 @@ which `<property>` is:
 | .Name    | String  | Sound card name
 | .Vendor  | String  | Sound card vendor
 | .Driver  | String  | Sound card driver
+| .BusID   | String  | Device ID<sup>1</sup><sup>2</sup>
+| .ChipID  | String  | Device ID<sup>2</sup>
+
+<sup>1</sup>Not implemented in Windows
+
+<sup>2</sup>Not implemented in macOS

@@ -26,6 +26,8 @@ which `<property>` is:
 | .State         | String | Network state<sup>2</sup>
 | .MacAddress    | String | MAC Address
 | .DeviceID      | String | Device ID
+| .BusID         | String | Device ID<sup>1</sup><sup>2</sup>
+| .ChipID        | String | Device ID<sup>2</sup>
 
 <sup>1</sup>Not implemented in Windows
 
